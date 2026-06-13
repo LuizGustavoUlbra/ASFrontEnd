@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo Flor de Lótus: tops, leggings, conjuntos, shorts e acessórios.">
+  <title>Catálogo | Flor de Lótus</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/images/logo-lotus.png" alt=""><span><strong>Flor de Lótus</strong><small>Activewear Feminino</small></span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Navegação principal"><a href="index.html">Início</a><a class="active" href="catalogo.html">Catálogo</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a></nav>
+      <div class="header-actions"><button class="icon-button" aria-label="Buscar">⌕</button><button class="icon-button desktop-only" aria-label="Minha conta">♙</button><button class="icon-button cart-button" aria-label="Carrinho">▢<span class="cart-count">0</span></button></div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <!-- Cabeçalho e filtros funcionais do catálogo. -->
+    <section class="catalog-section">
+      <div class="container">
+        <div class="page-heading reveal">
+          <p class="eyebrow">Descubra seu novo favorito</p>
+          <h1>Catálogo</h1>
+          <p>Peças que unem tecnologia, conforto e beleza.</p>
+        </div>
+        <div class="filter-bar reveal" role="group" aria-label="Filtrar produtos">
+          <button class="filter-button active" data-filter="todos" type="button">Todos</button>
+          <button class="filter-button" data-filter="tops" type="button">Tops</button>
+          <button class="filter-button" data-filter="leggings" type="button">Leggings</button>
+          <button class="filter-button" data-filter="conjuntos" type="button">Conjuntos</button>
+          <button class="filter-button" data-filter="shorts" type="button">Shorts</button>
+          <button class="filter-button" data-filter="acessorios" type="button">Acessórios</button>
+        </div>
+
+        <div class="product-grid catalog-grid" id="catalog-grid">
+          <article class="product-card reveal" data-category="tops"><a class="product-image" href="produto.html"><img src="assets/images/top-power-new.png" alt="Top Power Essential rosa"><span class="badge">Novo</span></a><button class="favorite-button" type="button" aria-label="Favoritar Top Power Essential">♡</button><div class="product-info"><a href="produto.html"><h3>Top Power Essential</h3></a><p>R$ 179,90</p><div class="color-dots"><i class="pink"></i><i class="navy"></i><i class="sand"></i></div></div></article>
+          <article class="product-card reveal" data-category="leggings"><a class="product-image" href="produto.html"><img src="assets/images/legging-move-new.png" alt="Legging Move grafite"><span class="badge">Best seller</span></a><button class="favorite-button" type="button" aria-label="Favoritar Legging Move">♡</button><div class="product-info"><a href="produto.html"><h3>Legging Move</h3></a><p>R$ 199,90</p><div class="color-dots"><i class="navy"></i><i class="gray"></i><i class="blush"></i></div></div></article>
+          <article class="product-card reveal" data-category="conjuntos"><a class="product-image" href="produto.html"><img src="assets/images/conjunto-focus-new.png" alt="Conjunto Focus preto"><span class="badge">Novo</span></a><button class="favorite-button" type="button" aria-label="Favoritar Conjunto Focus">♡</button><div class="product-info"><a href="produto.html"><h3>Conjunto Focus</h3></a><p>R$ 279,90</p><div class="color-dots"><i class="rose"></i><i class="navy"></i><i class="black"></i></div></div></article>
+          <article class="product-card reveal" data-category="shorts"><a class="product-image" href="produto.html"><img src="assets/images/shorts-air-new.png" alt="Shorts Air rosa"><span class="badge">Novo</span></a><button class="favorite-button" type="button" aria-label="Favoritar Shorts Air">♡</button><div class="product-info"><a href="produto.html"><h3>Shorts Air</h3></a><p>R$ 149,90</p><div class="color-dots"><i class="black"></i><i class="rose"></i><i class="blush"></i></div></div></article>
+          <article class="product-card reveal" data-category="tops"><a class="product-image product-alt" href="produto.html"><img src="assets/images/conjunto-focus-new.png" alt="Top Pulse preto"><span class="badge badge-dark">Essencial</span></a><button class="favorite-button" type="button" aria-label="Favoritar Top Pulse">♡</button><div class="product-info"><a href="produto.html"><h3>Top Pulse</h3></a><p>R$ 159,90</p><div class="color-dots"><i class="black"></i><i class="rose"></i></div></div></article>
+          <article class="product-card reveal" data-category="leggings"><a class="product-image product-alt" href="produto.html"><img src="assets/images/hero-campaign.png" alt="Legging Sculpt rosa"><span class="badge">Novo</span></a><button class="favorite-button" type="button" aria-label="Favoritar Legging Sculpt">♡</button><div class="product-info"><a href="produto.html"><h3>Legging Sculpt</h3></a><p>R$ 219,90</p><div class="color-dots"><i class="pink"></i><i class="black"></i><i class="navy"></i></div></div></article>
+          <article class="product-card reveal" data-category="acessorios"><a class="product-image accessory-card" href="produto.html"><div class="accessory-visual">FL</div><span class="badge badge-dark">Lifestyle</span></a><button class="favorite-button" type="button" aria-label="Favoritar Garrafa Flow">♡</button><div class="product-info"><a href="produto.html"><h3>Garrafa Flow</h3></a><p>R$ 89,90</p><div class="color-dots"><i class="pink"></i><i class="sand"></i></div></div></article>
+          <article class="product-card reveal" data-category="acessorios"><a class="product-image accessory-card accessory-dark" href="produto.html"><div class="accessory-visual">LOTUS</div><span class="badge">Novo</span></a><button class="favorite-button light-heart" type="button" aria-label="Favoritar Bolsa Studio">♡</button><div class="product-info"><a href="produto.html"><h3>Bolsa Studio</h3></a><p>R$ 189,90</p><div class="color-dots"><i class="black"></i><i class="blush"></i></div></div></article>
+        </div>
+        <p class="empty-state" hidden>Nenhum produto encontrado nesta categoria.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer compact-footer"><div class="container footer-grid"><div class="footer-brand"><a class="brand brand-light" href="index.html"><img src="assets/images/logo-lotus.png" alt=""><span><strong>Flor de Lótus</strong><small>Activewear Feminino</small></span></a><p>Vista sua melhor versão.</p></div><div><h3>Navegue</h3><a href="catalogo.html">Catálogo</a><a href="sobre.html">Sobre</a></div><div><h3>Ajuda</h3><a href="contato.html">Contato</a><a href="#">Guia de tamanhos</a></div><div class="newsletter"><h3>Receba novidades</h3><form><input type="email" aria-label="Seu e-mail" placeholder="Seu melhor e-mail"><button type="submit">→</button></form></div></div><div class="container footer-bottom"><span>© 2026 Flor de Lótus.</span><span>Feito para acompanhar você.</span></div></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

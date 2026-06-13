@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Entre em contato com a Flor de Lótus.">
+  <title>Contato | Flor de Lótus</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/images/logo-lotus.png" alt=""><span><strong>Flor de Lótus</strong><small>Activewear Feminino</small></span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav"><a href="index.html">Início</a><a href="catalogo.html">Catálogo</a><a href="sobre.html">Sobre</a><a class="active" href="contato.html">Contato</a></nav>
+      <div class="header-actions"><button class="icon-button" aria-label="Buscar">⌕</button><button class="icon-button desktop-only" aria-label="Minha conta">♙</button><button class="icon-button cart-button" aria-label="Carrinho">▢<span class="cart-count">0</span></button></div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="contact-section">
+      <div class="container contact-grid">
+        <!-- Informações para contato direto. -->
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Fale conosco</p>
+          <h1>Estamos aqui<br>para te ouvir.</h1>
+          <p>Tem dúvidas, sugestões ou precisa de ajuda? Fale com a gente. Teremos o maior prazer em te atender.</p>
+          <address class="contact-list">
+            <a href="https://wa.me/5511999999999"><span>◉</span><div><strong>WhatsApp</strong><small>(11) 99999-9999</small></div></a>
+            <a href="mailto:contato@flordelotus.com.br"><span>✉</span><div><strong>E-mail</strong><small>contato@flordelotus.com.br</small></div></a>
+            <a href="#"><span>◎</span><div><strong>Instagram</strong><small>@flordelotus.active</small></div></a>
+            <div><span>⌖</span><div><strong>Endereço</strong><small>São Paulo - SP</small></div></div>
+          </address>
+        </div>
+
+        <!-- Formulário validado no navegador. -->
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="field"><label for="name">Nome completo</label><input id="name" name="name" type="text" placeholder="Como podemos te chamar?" autocomplete="name"><small class="field-error"></small></div>
+          <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" placeholder="voce@email.com" autocomplete="email"><small class="field-error"></small></div>
+          <div class="field"><label for="subject">Assunto</label><select id="subject" name="subject"><option value="">Selecione uma opção</option><option>Dúvida sobre produto</option><option>Trocas e devoluções</option><option>Parcerias</option><option>Outro assunto</option></select><small class="field-error"></small></div>
+          <div class="field"><label for="message">Mensagem</label><textarea id="message" name="message" rows="6" placeholder="Conte para a gente como podemos ajudar"></textarea><small class="field-error"></small></div>
+          <button class="button button-primary" type="submit">Enviar mensagem</button>
+        </form>
+
+        <!-- Card decorativo que reforça a marca. -->
+        <div class="contact-brand-card reveal">
+          <img class="brand-card-bg" src="assets/images/marca-card-new.png" alt="">
+          <div class="brand-card-content"><img src="assets/images/logo-lotus.png" alt=""><strong>Flor de Lótus</strong><span>Activewear Feminino</span><p>Movimento, beleza e presença.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer compact-footer"><div class="container footer-bottom"><span>© 2026 Flor de Lótus.</span><span>Segunda a sexta, das 9h às 18h.</span></div></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

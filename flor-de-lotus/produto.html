@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Top Power Essential da Flor de Lótus.">
+  <title>Top Power Essential | Flor de Lótus</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/images/logo-lotus.png" alt=""><span><strong>Flor de Lótus</strong><small>Activewear Feminino</small></span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav"><a href="index.html">Início</a><a class="active" href="catalogo.html">Catálogo</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a></nav>
+      <div class="header-actions"><button class="icon-button" aria-label="Buscar">⌕</button><button class="icon-button desktop-only" aria-label="Minha conta">♙</button><button class="icon-button cart-button" aria-label="Carrinho">▢<span class="cart-count">0</span></button></div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="product-detail-section">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Navegação estrutural"><a href="index.html">Início</a><span>›</span><a href="catalogo.html">Catálogo</a><span>›</span><span>Top Power Essential</span></nav>
+        <div class="product-detail-grid">
+          <!-- Galeria de produto com miniaturas selecionáveis. -->
+          <div class="product-gallery reveal">
+            <div class="thumbnail-list">
+              <button class="thumbnail active" type="button" data-image="assets/images/top-power-new.png"><img src="assets/images/top-power-new.png" alt="Vista frontal"></button>
+              <button class="thumbnail" type="button" data-image="assets/images/hero-campaign.png"><img src="assets/images/hero-campaign.png" alt="Vista de corpo inteiro"></button>
+              <button class="thumbnail" type="button" data-image="assets/images/top-power-back.png"><img src="assets/images/top-power-back.png" alt="Vista posterior"></button>
+            </div>
+            <div class="main-product-image"><img id="main-product-image" src="assets/images/top-power-new.png" alt="Top Power Essential rosa"><button type="button" aria-label="Ampliar imagem">⌕</button></div>
+          </div>
+
+          <!-- Informações e opções interativas do produto. -->
+          <div class="product-details reveal">
+            <p class="eyebrow">Nova coleção</p>
+            <h1>Top Power Essential</h1>
+            <p class="detail-price">R$ 179,90</p>
+            <p class="detail-description">Sustentação e conforto para treinos de médio a alto impacto. Tecido tecnológico com toque macio e secagem rápida.</p>
+            <div class="option-group">
+              <div class="option-label">Cor: <strong id="selected-color-name">Rosa Blush</strong></div>
+              <div class="color-options">
+                <button class="color-option pink active" type="button" data-color="Rosa Blush" aria-label="Rosa Blush"></button>
+                <button class="color-option black" type="button" data-color="Preto" aria-label="Preto"></button>
+                <button class="color-option navy" type="button" data-color="Azul Marinho" aria-label="Azul Marinho"></button>
+                <button class="color-option sand" type="button" data-color="Areia" aria-label="Areia"></button>
+              </div>
+            </div>
+            <div class="option-group">
+              <div class="option-label split-label"><span>Tamanho: <strong id="selected-size-name">P</strong></span><a href="#">Guia de tamanhos</a></div>
+              <div class="size-options">
+                <button class="size-option active" type="button" data-size="P">P</button>
+                <button class="size-option" type="button" data-size="M">M</button>
+                <button class="size-option" type="button" data-size="G">G</button>
+                <button class="size-option" type="button" data-size="GG">GG</button>
+              </div>
+            </div>
+            <button class="button button-primary add-to-cart" type="button">Adicionar ao carrinho <span>▢</span></button>
+            <button class="button button-outline buy-now" type="button">Comprar agora</button>
+            <div class="detail-benefits">
+              <div><span>⌁</span><strong>Tecnologia</strong><small>Alta performance</small></div>
+              <div><span>▢</span><strong>Sustentação</strong><small>Treino seguro</small></div>
+              <div><span>♡</span><strong>Conforto</strong><small>Toque macio</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer compact-footer"><div class="container footer-bottom"><span>© 2026 Flor de Lótus.</span><a href="contato.html">Precisa de ajuda? Fale com a gente.</a></div></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
